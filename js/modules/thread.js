@@ -1,4 +1,4 @@
-export class Thread {
+class Thread {
   #wrap = document.querySelector('.wrap');
   #rail = document.getElementById('rail');
   #secs = [...document.querySelectorAll('.sec')];
@@ -28,7 +28,7 @@ export class Thread {
     this.#rail.style.setProperty('--p', `${progress}px`);
 
     for (const sec of this.#secs) {
-      sec.classList.toggle('on', sec.getBoundingClientRect().top + 112 < focusLine);
+      sec.classList.toggle('on', sec.getBoundingClientRect().top + 88 < focusLine);
     }
 
     if (this.#flow) {

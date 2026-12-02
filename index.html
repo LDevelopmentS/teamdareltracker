@@ -5,37 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NSLightSoft: OSINT tools, browser extensions, websites and analytics</title>
 <meta name="description" content="NSLightSoft builds OSINT tools, browser extensions, websites, and analytics metrics that share one data layer.">
-<meta name="theme-color" content="#1d4ed8">
+<meta name="theme-color" content="#070b1a">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/responsive.css">
-<script type="module" src="js/main.js"></script>
+<script defer src="js/config.js"></script><script defer src="js/modules/theme.js"></script><script defer src="js/modules/thread.js"></script><script defer src="js/modules/form.js"></script><script defer src="js/main.js"></script>
 </head>
-<body data-root="">
-<header class="site-header" id="site-header"></header>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<header class="site-header"><div class="bar">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b83ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="9" cy="9" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="14" cy="23" r="3"/><path d="M11.6 9.6l8.6 1.6M10.2 11.6l3 8.4M21.4 14.6l-5.2 6.4"/></g></svg>NSLightSoft</a>
+<nav class="nav" id="nav" aria-label="Main">
+<div class="nav-group"><a href="index.html#build">Products</a><div class="sub"><a href="products/osint-tools.html">OSINT tools</a><a href="products/browser-extensions.html">Browser extensions</a><a href="products/websites.html">Websites</a><a href="products/analytics-metrics.html">Analytics metrics</a></div></div>
+<a href="index.html#flow">How it connects</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="tools"><button class="icon-btn" id="theme-btn" type="button" aria-label="Switch color theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><a class="btn" href="contact.html">Book a demo</a><button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
 <main class="wrap" id="top">
 <div class="rail" id="rail"><b></b></div>
-<section class="hero">
-<div>
-<h1>Find it. Extend it. Publish it. Measure it.</h1>
-<p>NSLightSoft builds OSINT tools, browser extensions, websites, and analytics metrics that share one data layer, so every finding flows into the next product.</p>
+<section class="hero"><div>
+<h1 class="title-grad"><span>Find it.</span><span>Extend it.</span><span>Publish it.</span><span>Measure it.</span></h1>
+<p class="sub-lead">NSLightSoft builds OSINT tools, browser extensions, websites, and analytics metrics that share one data layer, so every finding flows into the next product.</p>
 <div class="row"><a class="btn" href="contact.html">Book a demo</a><a class="btn alt" href="#build">See what we build</a></div>
 </div>
 <svg class="graph" viewBox="0 0 480 420" role="img" aria-label="A link graph connecting a username, email, domain and profile to one case">
 <path class="e" d="M240 210 L96 90"/><path class="e" d="M240 210 L392 80"/><path class="e" d="M240 210 L400 300"/><path class="e" d="M240 210 L90 320"/><path class="e" d="M96 90 L90 320"/><path class="e" d="M392 80 L400 300"/>
-<circle class="n" cx="96" cy="90" r="30"/><text x="96" y="95" text-anchor="middle">username</text>
-<circle class="n" cx="392" cy="80" r="30"/><text x="392" y="85" text-anchor="middle">email</text>
-<circle class="n" cx="400" cy="300" r="30"/><text x="400" y="305" text-anchor="middle">domain</text>
-<circle class="n" cx="90" cy="320" r="30"/><text x="90" y="325" text-anchor="middle">profile</text>
-<circle class="core" cx="240" cy="210" r="38"/><text x="240" y="215" text-anchor="middle">case</text>
+<circle class="n" cx="96" cy="90" r="42"/><text x="96" y="95" text-anchor="middle">username</text>
+<circle class="n" cx="392" cy="80" r="42"/><text x="392" y="85" text-anchor="middle">email</text>
+<circle class="n" cx="400" cy="300" r="42"/><text x="400" y="305" text-anchor="middle">domain</text>
+<circle class="n" cx="90" cy="320" r="42"/><text x="90" y="325" text-anchor="middle">profile</text>
+<circle class="core" cx="240" cy="210" r="48"/><text x="240" y="215" text-anchor="middle">case</text>
 </svg>
 </section>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Link graphs</span><span>Page capture</span><span>Auto-translate</span><span>Case notes</span><span>Custom metrics</span><span>Client portals</span><span>Report pages</span><span>Alerts</span><span>Source log</span><span>Side panel lookup</span><span>Dashboards</span><span>CSV export</span><span>Link graphs</span><span>Page capture</span><span>Auto-translate</span><span>Case notes</span><span>Custom metrics</span><span>Client portals</span><span>Report pages</span><span>Alerts</span><span>Source log</span><span>Side panel lookup</span><span>Dashboards</span><span>CSV export</span></div></div>
 <section class="sec" id="build"><i class="node"></i>
 <h2>Four products on one thread</h2>
 <p class="lead">Each product works alone. Together they turn a finding into a tool, a page, and a number you can track.</p>
-<div class="items"><article class="item"><div><h3><a href="products/osint-tools.html">OSINT tools</a></h3><p>Search usernames, emails, domains, and public profiles in one place, then see how the results link to each other.</p><ul class="tags"><li>Link graphs</li><li>Case notes</li><li>CSV export</li></ul><a class="more" href="products/osint-tools.html">Learn about osint tools</a></div><div class="mock"><div>username <span>12 matches</span></div><div>domain <span>3 linked</span></div><div>profile <span>saved to case</span></div></div></article><article class="item"><div><h3><a href="products/browser-extensions.html">Browser extensions</a></h3><p>Take the same lookups into the page you are reading. Translate, capture, and flag content without leaving the tab.</p><ul class="tags"><li>Chrome</li><li>Page capture</li><li>Auto-translate</li></ul><a class="more" href="products/browser-extensions.html">Learn about browser extensions</a></div><div class="mock"><div>Translate this page <span>On</span></div><div>Capture to case <span>Ready</span></div><div>Flag profile <span>Saved</span></div></div></article><article class="item"><div><h3><a href="products/websites.html">Websites</a></h3><p>Fast, clear sites and portals for your team or clients, built to show your results in plain language.</p><ul class="tags"><li>Landing pages</li><li>Client portals</li><li>Reports</li></ul><a class="more" href="products/websites.html">Learn about websites</a></div><div class="mock"><div>Case report <span>Published</span></div><div>Client portal <span>3 users</span></div><div>Landing page <span>Live</span></div></div></article><article class="item"><div><h3><a href="products/analytics-metrics.html">Analytics metrics</a></h3><p>Define the numbers that matter, track them from every product, and see what changed from one week to the next.</p><ul class="tags"><li>Custom metrics</li><li>Trends</li><li>Alerts</li></ul><a class="more" href="products/analytics-metrics.html">Learn about analytics metrics</a></div><div class="mock"><div class="bars" aria-hidden="true"><i style="height:35%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:95%"></i></div><div>Searches per case <span>Up this week</span></div></div></article></div>
+<div class="bento"><a class="tile w4" href="products/osint-tools.html"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></span><h3>OSINT tools</h3><p>Search usernames, emails, domains, and public profiles in one place, then see how the results link to each other.</p><ul class="tags"><li>Link graphs</li><li>Case notes</li><li>CSV export</li></ul><div class="mock"><div>username <span>12 matches</span></div><div>domain <span>3 linked</span></div><div>profile <span>saved to case</span></div></div><span class="go">Explore osint tools</span></a><a class="tile w2" href="products/browser-extensions.html"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 12h6M12 9v6"/></svg></span><h3>Browser extensions</h3><p>Take the same lookups into the page you are reading. Translate, capture, and flag content without leaving the tab.</p><ul class="tags"><li>Chrome</li><li>Page capture</li><li>Auto-translate</li></ul><div class="mock"><div>Translate this page <span>On</span></div><div>Capture to case <span>Ready</span></div><div>Flag profile <span>Saved</span></div></div><span class="go">Explore browser extensions</span></a><a class="tile w2" href="products/websites.html"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><h3>Websites</h3><p>Fast, clear sites and portals for your team or clients, built to show your results in plain language.</p><ul class="tags"><li>Landing pages</li><li>Client portals</li><li>Reports</li></ul><div class="mock"><div>Case report <span>Published</span></div><div>Client portal <span>3 users</span></div><div>Landing page <span>Live</span></div></div><span class="go">Explore websites</span></a><a class="tile w4" href="products/analytics-metrics.html"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span><h3>Analytics metrics</h3><p>Define the numbers that matter, track them from every product, and see what changed from one week to the next.</p><ul class="tags"><li>Custom metrics</li><li>Trends</li><li>Alerts</li></ul><div class="mock"><div class="bars" aria-hidden="true"><i style="height:35%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:95%"></i></div><div>Searches per case <span>Up this week</span></div></div><span class="go">Explore analytics metrics</span></a></div>
 </section>
 <section class="sec" id="flow"><i class="node"></i>
 <h2>How the pieces connect</h2>
@@ -56,6 +66,14 @@
 <div class="row"><a class="btn" href="contact.html">Book a demo</a><a class="btn alt" href="index.html#build">Review the products</a></div></div>
 </section>
 </main>
-<footer id="site-footer"></footer>
+<footer class="site-footer">
+<div class="foot">
+<div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b83ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="9" cy="9" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="14" cy="23" r="3"/><path d="M11.6 9.6l8.6 1.6M10.2 11.6l3 8.4M21.4 14.6l-5.2 6.4"/></g></svg>NSLightSoft</a><p class="about">OSINT tools, browser extensions, websites, and analytics metrics on one data layer.</p></div>
+<div><h3>Products</h3><a href="products/osint-tools.html">OSINT tools</a><a href="products/browser-extensions.html">Browser extensions</a><a href="products/websites.html">Websites</a><a href="products/analytics-metrics.html">Analytics metrics</a></div>
+<div><h3>Company</h3><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+</div>
+<p class="legal">© 2026 NSLightSoft. All rights reserved.</p>
+<div class="mark" aria-hidden="true">NSLightSoft</div>
+</footer>
 </body>
 </html>

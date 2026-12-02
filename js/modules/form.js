@@ -1,6 +1,4 @@
-import { site } from '../config.js';
-
-export function initForm() {
+function initForm() {
   const form = document.getElementById('contact-form');
   if (!form) return;
   const status = document.getElementById('form-status');
@@ -21,6 +19,6 @@ export function initForm() {
     const subject = encodeURIComponent(`${data.interest || 'General'} enquiry from ${data.name}`);
     const body = encodeURIComponent(`${data.message}\n\nFrom: ${data.name} <${data.email}>`);
     status.textContent = 'Opening your email app to send the message.';
-    location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;
+    location.href = `mailto:${SITE.email}?subject=${subject}&body=${body}`;
   });
 }

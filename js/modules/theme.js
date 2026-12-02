@@ -1,21 +1,20 @@
-const KEY = 'nsl-theme';
+const THEME_KEY = 'nsl-theme';
 
-const read = () => {
-  try { return localStorage.getItem(KEY); } catch { return null; }
+const readTheme = () => {
+  try { return localStorage.getItem(THEME_KEY); } catch { return null; }
 };
-const write = (value) => {
-  try { localStorage.setItem(KEY, value); } catch {}
+const saveTheme = (value) => {
+  try { localStorage.setItem(THEME_KEY, value); } catch {}
 };
-
 const systemDark = () => matchMedia('(prefers-color-scheme: dark)').matches;
-const current = () => document.documentElement.dataset.theme ?? (systemDark() ? 'dark' : 'light');
+const currentTheme = () => document.documentElement.dataset.theme ?? (systemDark() ? 'dark' : 'light');
 
-export function initTheme() {
-  const saved = read();
+function initTheme() {
+  const saved = readTheme();
   if (saved) document.documentElement.dataset.theme = saved;
   document.getElementById('theme-btn')?.addEventListener('click', () => {
-    const next = current() === 'dark' ? 'light' : 'dark';
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
-    write(next);
+    saveTheme(next);
   });
 }
