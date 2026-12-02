@@ -1,0 +1,13 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--font-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(38px,5.6vw,68px);font-weight:800}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700;max-width:20ch}
+h3{font-size:24px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:6px}
+.lead{max-width:60ch;color:var(--mute);font-size:19px;margin-top:18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
